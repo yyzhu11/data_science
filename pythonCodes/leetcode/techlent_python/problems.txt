@@ -1,27 +1,3 @@
-0_sort:
-    Leetcode 1460. Make Two Arrays Equal by Reversing Subarrays
-    Leetcode 853. Car Fleet (Medium)
-    Leetcode 973. K Closest Points to Origin (Medium)
-    Leetcode 1030. Matrix Cells in Distance Order
-    Leetcode 274. H-Index (Medium)
-    Leetcode 179. Largest Number (Medium)
-    Leetcode 1054. Distant Barcodes (Medium)
-    Leetcode 1057. Campus Bikes (Medium)
-    Leetcode 147. Insertion Sort List (Medium)
-    Leetcode 88. Merge Sorted Array
-    Leetcode 215. Kth Largest Element in an Array (Medium)
-    Leetcode 912. Sort an Array (Medium)
-    Leetcode 347. Top K Frequent Elements (Medium)
-    Leetcode 451. Sort Characters By Frequency (Medium)
-    Leetcode 939. Minimum Area Rectangle (Medium)
-    Leetcode 963. Minimum Area Rectangle II (Medium)
-    Leetcode 280. Wiggle Sort (Medium)
-    Leetcode 324. Wiggle Sort II (Medium)
-    Leetcode 969. Pancake Sorting (Medium)
-    Leetcode 41. First Missing Positive (Hard)
-    Leetcode 296. Best Meeting Point (Hard)
-    Leetcode 327. Count of Range Sum (Hard)
-    Leetcode 493. Reverse Pairs (Hard)
 -----------------------------------------------------
 1_hashtable:
 Leetcode 705. Design HashSet 
@@ -120,11 +96,11 @@ Leetcode 2089. Find Target Indices After Sorting Array
 Leetcode 628. Maximum Product of Three Numbers
 Leetcode 1200. Minimum Absolute Difference
 Leetcode 1287. Element Appearing More Than 25% In Sorted Array
+Leetcode 263. Ugly Number
 Leetcode 264. Ugly Number II (Medium)
 Leetcode 373. Find K Pairs with Smallest Sums (Medium)
 Leetcode 360. Sort Transformed Array
 Leetcode 1243. Array Transformation
-Leetcode 1439. Find the Kth Smallest Sum of a Matrix With Sorted Rows(Hard)
 Leetcode 598. Range Addition II
 Leetcode 766. Toeplitz Matrix
 Leetcode 661. Image Smoother
@@ -138,6 +114,7 @@ Leetcode 498. Diagonal Traverse (Medium)
 Leetcode 1314. Matrix Block Sum (Medium)
 Leetcode 240. Search a 2D Matrix II (Medium)
 Leetcode 419. Battleships in a Board (Medium)
+Leetcode 1439. Find the Kth Smallest Sum of a Matrix With Sorted Rows(Hard)
 Leetcode 891. Sum of Subsequence Widths (Hard)
 Leetcode 65. Valid Number (Hard)
 Leetcode 363. Max Sum of Rectangle No Larger Than K (Hard)
@@ -196,10 +173,10 @@ Leetcode 5. Longest Palindromic Substring (Medium)
 Leetcode 647. Palindromic Substrings (Medium)
 Leetcode 214. Shortest Palindrome (Hard)
 Leetcode 392. Is Subsequence
+Leetcode 674. Longest Continuous Increasing Subsequence
 Leetcode 521. Longest Uncommon Subsequence I
 Leetcode 522. Longest Uncommon Subsequence II (Medium)
 Leetcode 159. Longest Substring with At Most Two Distinct Characters (Medium)
-Leetcode 674. Longest Continuous Increasing Subsequence
 Leetcode 344. Reverse String
 Leetcode 541. Reverse String II
 Leetcode 151. Reverse Words in a String (Medium)
@@ -236,6 +213,7 @@ Leetcode 633. Sum of Square Numbers (Medium)
 Leetcode 344. Reverse String
 Leetcode 345. Reverse Vowels of a String
 Leetcode 977. Squares of a Sorted Array
+Leetcode 360. Sort Transformed Array
 Leetcode 1470. Shuffle the Array
 Leetcode 870. Advantage Shuffle (Medium)
 Leetcode 75. Sort Colors (Medium)
@@ -324,6 +302,9 @@ Leetcode 2426. Number of Pairs Satisfying Inequality (Hard)
 Leetcode 354. Russian Doll Envelopes (Hard)
 Leetcode 363. Max Sum of Rectangle No Larger Than K(Hard)
 Leetcode 1231. Divide Chocolate(Hard)
+Leetcode 241. Different Ways to Add Parentheses (Medium)
+Leetcode 932. Beautiful Array (Medium)
+Leetcode 312. Burst Balloons (Hard)
 -----------------------------------------------------
 6_queue_stack:
 Leetcode 1381. Design a Stack With Increment Operation (Medium)
@@ -465,6 +446,11 @@ Leetcode 14. Longest Common Prefix
 Leetcode 648. Replace Words (Medium)
 Leetcode 677. Map Sum Pairs (Medium)
 Leetcode 792. Number of Matching Subsequences (Medium)
+Leetcode 386. Lexicographical Numbers (Medium)
+Leetcode 421. Maximum XOR of Two Numbers in an Array (Medium)
+Leetcode 472. Concatenated Words (Hard)
+Leetcode 336. Palindrome Pairs (Hard)
+Leetcode 440. K-th Smallest in Lexicographical Order (Hard)
 -----------------------------------------------------
 8_Tree_Traversal_DFS:
 Leetcode 144. Binary Tree Preorder Traversal
@@ -541,6 +527,10 @@ Leetcode 433. Minimum Genetic Mutation (Medium)
 Leetcode 529. Minesweeper (Medium)
 Leetcode 934. Shortest Bridge (Medium)
 Leetcode 675. Cut Off Trees for Golf Event (Hard)
+Leetcode 802. Find Eventual Safe States (Medium)
+Leetcode 399. Evaluate Division (Medium)
+Leetcode 1462. Course Schedule IV (Medium)
+Leetcode 269. Alien Dictionary (Hard)
 -----------------------------------------------------
 9_backtracking:
 Leetcode 17. Letter Combinations of a Phone Number (Medium)
@@ -706,6 +696,7 @@ Leetcode 2608. Shortest Cycle in a Graph (Hard)
 Leetcode 1000. Minimum Cost to Merge Stones (Hard)
 Leetcode 312. Burst Balloons (Hard)
 Leetcode 375. Guess Number Higher or Lower II (Medium)
+Leetcode 486. Predict the Winner (Medium)
 Leetcode 664. Strange Printer (Hard)
 Leetcode 546. Remove Boxes (Hard)
 Leetcode 279. Perfect Squares (Medium)
@@ -759,8 +750,13 @@ Leetcode 23. Merge k Sorted Lists (Hard)
 Leetcode 25. Reverse Nodes in k-Group (Hard)
 -----------------------------------------------------
 12_Greedy:
+Leetcode 561. Array Partition
 Leetcode 455. Assign Cookies
 Leetcode 179. Largest Number (Medium)
+Leetcode 581. Shortest Unsorted Continuous Subarray (Medium)
+Leetcode 376. Wiggle Subsequence (Medium)
+Leetcode 334. Increasing Triplet Subsequence (Medium)
+Leetcode 659. Split Array into Consecutive Subsequences (Medium)
 Leetcode 881. Boats to Save People (Medium)
 Leetcode 1196. How Many Apples Can You Put into the Basket
 Leetcode 1921. Eliminate Maximum Number of Monsters (Medium)
@@ -813,9 +809,10 @@ Leetcode 2600. K Items With the Maximum Sum
 Leetcode 2642. Design Graph With Shortest Path Calculator(Hard)
 Leetcode 2655. Find Maximal Uncovered Ranges
 Leetcode 2697. Lexicographically Smallest Palindrome
-Leetcode 241. Different Ways to Add Parentheses (Medium)
-Leetcode 932. Beautiful Array (Medium)
-Leetcode 312. Burst Balloons (Hard)
+Leetcode 517. Super Washing Machines (Hard)
+Leetcode 649. Dota2 Senate (Medium)
+Leetcode 420. Strong Password Checker (Hard)
+Leetcode 321. Create Maximum Number (Hard)
 Leetcode 17. Letter Combinations of a Phone Number (Medium)
 -----------------------------------------------------
 13_bit_op:
@@ -892,12 +889,19 @@ Leetcode 56. Merge Intervals (Medium)
 Leetcode 57. Insert Interval (Medium)
 Leetcode 189. Rotate Array (Medium)
 Leetcode 204. Count Primes (Medium)
-Leetcode 149. Max Points on a Line (Hard)
 Leetcode 384. Shuffle an Array (Medium)
-Leetcode 528. Random Pick with Weight (Medium)
-Leetcode 382. Linked List Random Node (Medium)
-Leetcode 470. Implement Rand10() Using Rand7() (Medium）
 Leetcode 65. Valid Number (Hard)
+Leetcode 593. Valid Square (Medium)
+Leetcode 447. Number of Boomerangs (Medium)
+Leetcode 223. Rectangle Area (Medium)
+Leetcode 149. Max Points on a Line (Hard)
+Leetcode 528. Random Pick with Weight (Medium)
+Leetcode 497. Random Point in Non-overlapping Rectangles (Medium)
+Leetcode 382. Linked List Random Node (Medium)
+Leetcode 398. Random Pick Index (Medium)
+Leetcode 470. Implement Rand10() Using Rand7() (Medium）
+Leetcode 478. Generate Random Point in a Circle (Medium)
+Leetcode 519. Random Flip Matrix (Medium)
 Leetcode 252. Meeting Rooms
 Leetcode 253. Meeting Rooms II (Medium)
 Leetcode 56. Merge Intervals (Medium)
@@ -925,11 +929,32 @@ Leetcode 565. Array Nesting (Medium)
 Leetcode 269. Alien Dictionary (Hard)
 Leetcode 882. Reachable Nodes In Subdivided Graph (Hard)
 Leetcode 506. Relative Ranks
+Leetcode 1046. Last Stone Weight
+Leetcode 1792. Maximum Average Pass Ratio (Medium)
+Leetcode 1801. Number of Orders in the Backlog (Medium)
+Leetcode 1845. Seat Reservation Manager (Medium)
+Leetcode 1942. The Number of the Smallest Unoccupied Chair (Medium)
+Leetcode 1985. Find the Kth Largest Integer in the Array (Medium)
+Leetcode 703. Kth Largest Element in a Stream
+Leetcode 912. Sort an Array (Medium)
+Leetcode 215. Kth Largest Element in an Array (Medium)
+Leetcode 378. Kth Smallest Element in a Sorted Matrix(Medium)
+Leetcode 658. Find K Closest Elements (Medium)
+Leetcode 786. K-th Smallest Prime Fraction (Medium)
+Leetcode 373. Find K Pairs with Smallest Sums (Medium)
 Leetcode 347. Top K Frequent Elements (Medium)
+Leetcode 264. Ugly Number II (Medium)
 Leetcode 313. Super Ugly Number (Medium)
+Leetcode 2462. Total Cost to Hire K Workers (Medium)
+Leetcode 870. Advantage Shuffle (Medium)
+Leetcode 407. Trapping Rain Water II (Hard)
+Leetcode 239. Sliding Window Maximum (Hard)
+Leetcode 480. Sliding Window Median (Hard)
+Leetcode 1383. Maximum Performance of a Team (Hard)
 Leetcode 23. Merge k Sorted Lists (Hard)
 Leetcode 295. Find Median from Data Stream (Hard)
 Leetcode 218. The Skyline Problem (Hard)
+Leetcode 630. Course Schedule III (Hard)
 Leetcode 307. Range Sum Query - Mutable (Medium)
 Leetcode 729. My Calendar I (Medium)
 Leetcode 731. My Calendar II (Medium)
@@ -940,11 +965,18 @@ Leetcode 308. Range Sum Query 2D - Mutable (Hard)
 Leetcode 699. Falling Squares (Hard)
 -----------------------------------------------------
 16_Design_Data_Structure:
-Leetcode 432. All O`one Data Structure (Hard)
 Leetcode 2353. Design a Food Rating System (Medium)
 Leetcode 1912. Design Movie Rental System (Hard)
 Leetcode 635. Design Log Storage System
 Leetcode 1756. Design Most Recently Used Queue
+Leetcode 355. Design Twitter (Medium)
+Leetcode 1396. Design Underground System (Medium)
 Leetcode 2349. Design a Number Container System (Medium)
 Leetcode 1797. Design Authentication Manager (Medium)
+Leetcode 284. Peeking Iterator (Medium)
+Leetcode 146. LRU Cache (Medium)
+Leetcode 460. LFU Cache (Hard)
+Leetcode 380. Insert Delete GetRandom O(1) (Medium)
+Leetcode 381. Insert Delete GetRandom O(1) - Duplicates allowed (Hard)
+Leetcode 432. All O`one Data Structure (Hard)
 -----------------------------------------------------

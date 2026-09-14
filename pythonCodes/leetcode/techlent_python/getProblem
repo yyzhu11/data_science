@@ -1,7 +1,8 @@
 echo '0_sort:' >  problems.txt
 grep 'Leetcode' 0_sort.ipynb >> problems.txt
 sed 's/    "# //g' problems.txt > problems_new.txt
-sed 's/\\n",//g' problems_new.txt > problems.txt
+sed 's/\\n",//g' problems_new.txt > problems_text.txt
+sed -i 's/^[[:space:]]*//' problems_text.txt > problems.txt
 echo '-----------------------------------------------------' >> problems.txt
 
 echo '1_hashtable:' >>  problems.txt
