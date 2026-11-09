@@ -124,3 +124,11 @@ sed 's/\\n",//g' problems.txt > problems_new.txt
 cp problems_new.txt problems.txt
 echo '-----------------------------------------------------' >> problems.txt
 
+echo '17_Jump_Problem:' >>  problems.txt
+grep 'Leetcode' 17_Jump_Problem.ipynb >> problems.txt
+sed 's/    "# //g' problems.txt > problems_new.txt
+sed 's/    "## //g' problems_new.txt > problems.txt
+sed 's/\\n",//g' problems.txt > problems_new.txt
+cp problems_new.txt problems.txt
+echo '-----------------------------------------------------' >> problems.txt
+

@@ -58,6 +58,7 @@ Leetcode 846. Hand of Straights (Medium)
 2_array:
 Leetcode 303. Range Sum Query - Immutable
 Leetcode 304. Range Sum Query 2D - Immutable (Medium)
+Leetcode 1314. Matrix Block Sum (Medium)
 Leetcode 1480. Running Sum of 1d Array
 Leetcode 724. Find Pivot Index
 Leetcode 1524. Number of Sub-arrays With Odd Sum (Medium)
@@ -111,7 +112,6 @@ Leetcode 289. Game of Life (Medium)
 Leetcode 54. Spiral Matrix (Medium)
 Leetcode 59. Spiral Matrix II (Medium)
 Leetcode 498. Diagonal Traverse (Medium)
-Leetcode 1314. Matrix Block Sum (Medium)
 Leetcode 240. Search a 2D Matrix II (Medium)
 Leetcode 419. Battleships in a Board (Medium)
 Leetcode 1439. Find the Kth Smallest Sum of a Matrix With Sorted Rows(Hard)
@@ -304,6 +304,7 @@ Leetcode 363. Max Sum of Rectangle No Larger Than K(Hard)
 Leetcode 1231. Divide Chocolate(Hard)
 Leetcode 241. Different Ways to Add Parentheses (Medium)
 Leetcode 932. Beautiful Array (Medium)
+Leetcode 667. Beautiful Arrangement II (Medium)
 Leetcode 312. Burst Balloons (Hard)
 -----------------------------------------------------
 6_queue_stack:
@@ -635,6 +636,8 @@ Leetcode 95. Unique Binary Search Trees II (Medium)
 Leetcode 97. Interleaving String (Medium)
 Leetcode 55. Jump Game (Medium)
 Leetcode 45. Jump Game II (Medium)
+Leetcode 1871. Jump Game VII (Medium)
+Leetcode 1306. Jump Game III (Medium)
 Leetcode 233. Number of Digit One (Hard)
 Leetcode 600. Non-negative Integers without Consecutive Ones (Hard)
 Leetcode 1025. Divisor Game
@@ -979,3 +982,11 @@ Leetcode 460. LFU Cache (Hard)
 Leetcode 380. Insert Delete GetRandom O(1) (Medium)
 Leetcode 381. Insert Delete GetRandom O(1) - Duplicates allowed (Hard)
 Leetcode 432. All O`one Data Structure (Hard)
+-----------------------------------------------------
+17_Jump_Problem:
+Leetcode 55. Jump Game (Medium)
+Leetcode 45. Jump Game II (Medium)
+Leetcode 1871. Jump Game VII (Medium)
+Leetcode 1306. Jump Game III (Medium)
+Leetcode 1654. Minimum Jumps to Reach Home （Medium）
+Leetcode 2297. Jump Game VIII (Medium)
