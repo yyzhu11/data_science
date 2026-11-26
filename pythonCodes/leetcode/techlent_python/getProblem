@@ -31,55 +31,58 @@ sed 's/    "# //g' problems.txt > problems_new.txt
 sed 's/\\n",//g' problems_new.txt > problems.txt
 echo '-----------------------------------------------------' >> problems.txt
 
-echo '5_binary_search:' >>  problems.txt
-grep 'Leetcode' 5_binary_search.ipynb >> problems.txt
+
+echo '5_linked_list:' >>  problems.txt
+grep 'Leetcode' 5_linked_list.ipynb >> problems.txt
 sed 's/    "# //g' problems.txt > problems_new.txt
 sed 's/\\n",//g' problems_new.txt > problems.txt
 echo '-----------------------------------------------------' >> problems.txt
 
 
-echo '6_queue_stack:' >>  problems.txt
-grep 'Leetcode' 6_queue_stack.ipynb >> problems.txt
+echo '6_binary_search:' >>  problems.txt
+grep 'Leetcode' 6_binary_search.ipynb >> problems.txt
+sed 's/    "# //g' problems.txt > problems_new.txt
+sed 's/\\n",//g' problems_new.txt > problems.txt
+echo '-----------------------------------------------------' >> problems.txt
+
+
+echo '7_queue_stack:' >>  problems.txt
+grep 'Leetcode' 7_queue_stack.ipynb >> problems.txt
 sed 's/    "# //g' problems.txt > problems_new.txt
 sed 's/\\n",//g' problems_new.txt > problems.txt
 echo '-----------------------------------------------------' >> problems.txt
 
 
 
-echo '7_recursion_tree:' >>  problems.txt
-grep 'Leetcode' 7_recursion_tree.ipynb >> problems.txt
+echo '8_recursion_tree:' >>  problems.txt
+grep 'Leetcode' 8_recursion_tree.ipynb >> problems.txt
 sed 's/    "# //g' problems.txt > problems_new.txt
 sed 's/    "## //g' problems_new.txt > problems.txt
 sed 's/\\n",//g' problems.txt > problems_new.txt
 cp problems_new.txt problems.txt
 echo '-----------------------------------------------------' >> problems.txt
 
-echo '8_Tree_Traversal_DFS:' >>  problems.txt
-grep 'Leetcode' 8_Tree_Traversal_DFS.ipynb >> problems.txt
+echo '9_Tree_Traversal_DFS:' >>  problems.txt
+grep 'Leetcode' 9_Tree_Traversal_DFS.ipynb >> problems.txt
 sed 's/    "# //g' problems.txt > problems_new.txt
 sed 's/\\n",//g' problems_new.txt > problems.txt
 echo '-----------------------------------------------------' >> problems.txt
 
 
-echo '9_backtracking:' >>  problems.txt
-grep 'Leetcode' 9_backtracking.ipynb >> problems.txt
+echo '10_backtracking:' >>  problems.txt
+grep 'Leetcode' 10_backtracking.ipynb >> problems.txt
 sed 's/    "# //g' problems.txt > problems_new.txt
 sed 's/\\n",//g' problems_new.txt > problems.txt
 echo '-----------------------------------------------------' >> problems.txt
 
 
-echo '10_dynamic_programming:' >>  problems.txt
-grep 'Leetcode' 10_dynamic_programming.ipynb >> problems.txt
+echo '11_dynamic_programming:' >>  problems.txt
+grep 'Leetcode' 11_dynamic_programming.ipynb >> problems.txt
 sed 's/    "# //g' problems.txt > problems_new.txt
 sed 's/\\n",//g' problems_new.txt > problems.txt
 echo '-----------------------------------------------------' >> problems.txt
 
 
-echo '11_linked_list:' >>  problems.txt
-grep 'Leetcode' 11_linked_list.ipynb >> problems.txt
-sed 's/    "# //g' problems.txt > problems_new.txt
-sed 's/\\n",//g' problems_new.txt > problems.txt
-echo '-----------------------------------------------------' >> problems.txt
 
 
 echo '12_Greedy:' >>  problems.txt
@@ -131,4 +134,7 @@ sed 's/    "## //g' problems_new.txt > problems.txt
 sed 's/\\n",//g' problems.txt > problems_new.txt
 cp problems_new.txt problems.txt
 echo '-----------------------------------------------------' >> problems.txt
+
+rm problems_new.txt
+
 
