@@ -1,5 +1,6 @@
 0_sort:
-"## Leetcode 1460. Make Two Arrays Equal by Reversing Subarrays
+Leetcode 1460. Make Two Arrays Equal by Reversing Subarrays
+Leetcode 506. Relative Ranks
 Leetcode 853. Car Fleet (Medium)
 Leetcode 973. K Closest Points to Origin (Medium)
 Leetcode 1030. Matrix Cells in Distance Order
@@ -13,6 +14,8 @@ Leetcode 1057. Campus Bikes (Medium)
 "## Leetcode 912. Sort an Array (Medium)
 "## Leetcode 347. Top K Frequent Elements (Medium)
 "## Leetcode 451. Sort Characters By Frequency (Medium)
+"## Leetcode 264. Ugly Number II (Medium)
+"## Leetcode 373. Find K Pairs with Smallest Sums (Medium)
 Leetcode 939. Minimum Area Rectangle (Medium)
 Leetcode 963. Minimum Area Rectangle II (Medium)
 Leetcode 280. Wiggle Sort (Medium)

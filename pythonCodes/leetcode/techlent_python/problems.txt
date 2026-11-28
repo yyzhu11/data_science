@@ -19,6 +19,8 @@ Leetcode 169. Majority Element
 Leetcode 242. Valid Anagram
 Leetcode 383. Ransom Note
 Leetcode 697. Degree of an Array
+Leetcode 1287. Element Appearing More Than 25% In Sorted Array
+Leetcode 409. Longest Palindrome
 Leetcode 554. Brick Wall (Medium)
 Leetcode 692. Top K Frequent Words (Medium)
 Leetcode 347. Top K Frequent Elements (Medium)
@@ -65,8 +67,9 @@ Leetcode 1524. Number of Sub-arrays With Odd Sum (Medium)
 Leetcode 1749. Maximum Absolute Sum of Any Subarray (Medium)
 Leetcode 560. Subarray Sum Equals K (Medium)
 Leetcode 930. Binary Subarrays With Sum (Medium)
-Leetcode 325. Maximum Size Subarray Sum Equals k (Medium)
+Leetcode 1248. Count Number of Nice Subarrays (Medium)
 Leetcode 523. Continuous Subarray Sum (Medium)
+Leetcode 325. Maximum Size Subarray Sum Equals k (Medium)
 Leetcode 525. Contiguous Array (Medium)
 Leetcode 238. Product of Array Except Self (Medium)
 Leetcode 370. Range Addition (Medium)
@@ -76,23 +79,22 @@ Leetcode 2536. Increment Submatrices by One (Medium)
 Leetcode 575. Distribute Candies
 Leetcode 485. Max Consecutive Ones
 Leetcode 495. Teemo Attacking
+Leetcode 1929. Concatenation of Array
+Leetcode 1920. Build Array from Permutation
 Leetcode 414. Third Maximum Number
 Leetcode 645. Set Mismatch
 Leetcode 2460. Apply Operations to an Array
+Leetcode 118. Pascal's Triangle
+Leetcode 119. Pascal's Triangle II
 Leetcode 453. Minimum Moves to Equal Array Elements (Medium)
+Leetcode 396. Rotate Function (Medium)
 Leetcode 532. K-diff Pairs in an Array (Medium)
 Leetcode 189. Rotate Array (Medium)
-Leetcode 396. Rotate Function (Medium)
 Leetcode 1508. Range Sum of Sorted Subarray Sums (Medium)
-Leetcode 1248. Count Number of Nice Subarrays (Medium)
 Leetcode 163. Missing Ranges (Medium)
 Leetcode 769. Max Chunks To Make Sorted (Medium)
 Leetcode 713. Subarray Product Less Than K (Medium)
 Leetcode 665. Non-decreasing Array (Medium)
-Leetcode 118. Pascal's Triangle
-Leetcode 119. Pascal's Triangle II
-Leetcode 1920. Build Array from Permutation
-Leetcode 1929. Concatenation of Array
 Leetcode 2089. Find Target Indices After Sorting Array
 Leetcode 628. Maximum Product of Three Numbers
 Leetcode 1200. Minimum Absolute Difference
@@ -202,6 +204,7 @@ Leetcode 142. Linked List Cycle II (Medium)
 Leetcode 457. Circular Array Loop (Medium)
 Leetcode 509. Fibonacci Number
 Leetcode 198. House Robber (Medium)
+Leetcode 1679. Max Number of K-Sum Pairs (Medium)
 Leetcode 1. Two Sum
 Leetcode 167. Two Sum II - Input array is sorted
 Leetcode 15. 3Sum (Medium)
@@ -209,6 +212,7 @@ Leetcode 16. 3Sum Closest (Medium)
 Leetcode 18. 4Sum (Medium)
 Leetcode 125. Valid Palindrome
 Leetcode 680. Valid Palindrome II
+Leetcode 647. Palindromic Substrings (Medium)
 Leetcode 633. Sum of Square Numbers (Medium)
 Leetcode 344. Reverse String
 Leetcode 345. Reverse Vowels of a String
@@ -219,7 +223,6 @@ Leetcode 870. Advantage Shuffle (Medium)
 Leetcode 75. Sort Colors (Medium)
 Leetcode 11. Container With Most Water (Medium)
 Leetcode 611. Valid Triangle Number (Medium)
-Leetcode 1679. Max Number of K-Sum Pairs (Medium)
 Leetcode 42. Trapping Rain Water(Hard)
 Leetcode 392. Is Subsequence
 Leetcode 88. Merge Sorted Array 
@@ -229,34 +232,81 @@ Leetcode 925. Long Pressed Name
 Leetcode 844. Backspace String Compare
 Leetcode 524. Longest Word in Dictionary through Deleting (Medium)
 Leetcode 1213. Intersection of Three Sorted Arrays
+Leetcode 647. Palindromic Substrings (Medium)
+Leetcode 134. Gas Station (Medium)
 Leetcode 643. Maximum Average Subarray I
 Leetcode 3. Longest Substring Without Repeating Characters (Medium)
 Leetcode 674. Longest Continuous Increasing Subsequence
 Leetcode 159. Longest Substring with At Most Two Distinct Characters (Medium)
 Leetcode 1004. Max Consecutive Ones III (Medium)
 Leetcode 424. Longest Repeating Character Replacement (Medium)
-Leetcode 76. Minimum Window Substring (Hard)
-Leetcode 340. Longest Substring with At Most K Distinct Characters (Hard)
 Leetcode 187. Repeated DNA Sequences(Medium)
 Leetcode 567. Permutation in String (Medium)
+Leetcode 713. Subarray Product Less Than K (Medium)
 Leetcode 209. Minimum Size Subarray Sum (Medium)
 Leetcode 1456. Maximum Number of Vowels in a Substring of Given Length(Medium)
 Leetcode 1493. Longest Subarray of 1's After Deleting One Element(Medium)
 Leetcode 1658. Minimum Operations to Reduce X to Zero (Medium)
 Leetcode 438. Find All Anagrams in a String
 Leetcode 30. Substring with Concatenation of All Words (Hard)
+Leetcode 76. Minimum Window Substring (Hard)
+Leetcode 340. Longest Substring with At Most K Distinct Characters (Hard)
 Leetcode 82. Remove Duplicates from Sorted List II (Medium)
 Leetcode 31. Next Permutation (Medium)
 Leetcode 556. Next Greater Element III (Medium)
-Leetcode 647. Palindromic Substrings (Medium)
-Leetcode 409. Longest Palindrome
-Leetcode 134. Gas Station (Medium)
 Leetcode 169. Majority Element
 Leetcode 4. Median of Two Sorted Arrays (Hard)
 Leetcode 44. Wildcard Matching (Hard)
 Leetcode 632. Smallest Range Covering Elements from K Lists (Hard)
 -----------------------------------------------------
-5_binary_search:
+5_linked_list:
+Leetcode 237. Delete Node in a Linked List
+Leetcode 203. Remove Linked List Elements
+Leetcode 160. Intersection of Two Linked Lists
+Leetcode 83. Remove Duplicates from Sorted List
+Leetcode 876. Middle of the Linked List
+Leetcode 206. Reverse Linked List
+Leetcode 24. Swap Nodes in Pairs (Medium)
+Leetcode 61. Rotate List (Medium)
+Leetcode 234. Palindrome Linked List
+Leetcode 92. Reverse Linked List II (Medium)
+Leetcode 21. Merge Two Sorted Lists
+Leetcode 114. Flatten Binary Tree to Linked List (Medium)
+Leetcode 141. Linked List Cycle
+Leetcode 142. Linked List Cycle II (Medium)
+Leetcode 1836. Remove Duplicates From an Unsorted Linked List
+Leetcode 1474. Delete N Nodes After M Nodes of a Linked List
+Leetcode 143. Reorder List (Medium)
+Leetcode 146. LRU Cache (Medium)
+Leetcode 147. Insertion Sort List (Medium)
+Leetcode 148. Sort List (Medium)
+Leetcode 19. Remove Nth Node From End of List (Medium)
+Leetcode 2. Add Two Numbers (Medium)
+Leetcode 445. Add Two Numbers II (Medium)
+Leetcode 707. Design Linked List (Medium)
+Leetcode 82. Remove Duplicates from Sorted List II (Medium)
+Leetcode 86. Partition List (Medium)
+Leetcode 109. Convert Sorted List to Binary Search Tree (Medium)
+Leetcode 138. Copy List with Random Pointer (Medium)
+Leetcode 328. Odd Even Linked List (Medium)
+Leetcode 369. Plus One Linked List (Medium)
+Leetcode 379. Design Phone Directory (Medium)
+Leetcode 426. Convert Binary Search Tree to Sorted Doubly Linked List (Medium)
+Leetcode 725. Split Linked List in Parts (Medium)
+Leetcode 708. Insert into a Cyclic Sorted List (Medium)
+Leetcode 817. Linked List Components (Medium)
+Leetcode 430. Flatten a Multilevel Doubly Linked List (Medium)
+Leetcode 1019. Next Greater Node In Linked List (Medium)
+Leetcode 2487. Remove Nodes From Linked List (Medium)
+Leetcode 1634. Add Two Polynomials Represented as Linked Lists (Medium)
+Leetcode 1669. Merge In Between Linked Lists (Medium)
+Leetcode 1721. Swapping Nodes in a Linked List (Medium)
+Leetcode 2046. Sort Linked List Already Sorted Using Absolute Values (Medium)
+Leetcode 2095. Delete the Middle Node of a Linked List (Medium)
+Leetcode 23. Merge k Sorted Lists (Hard)
+Leetcode 25. Reverse Nodes in k-Group (Hard)
+-----------------------------------------------------
+6_binary_search:
 Leetcode 704. Binary Search
 Leetcode 34. Find First and Last Position of Element in Sorted Array(Medium)
 Leetcode 540. Single Element in a Sorted Array (Medium)
@@ -307,7 +357,7 @@ Leetcode 932. Beautiful Array (Medium)
 Leetcode 667. Beautiful Arrangement II (Medium)
 Leetcode 312. Burst Balloons (Hard)
 -----------------------------------------------------
-6_queue_stack:
+7_queue_stack:
 Leetcode 1381. Design a Stack With Increment Operation (Medium)
 Leetcode 155. Min Stack (Medium)
 Leetcode 716. Max Stack
@@ -320,8 +370,7 @@ Leetcode 316. Remove Duplicate Letters (Medium)
 Leetcode 42. Trapping Rain Water (Hard)
 Leetcode 84. Largest Rectangle in Histogram (Hard)
 Leetcode 1544. Make The String Great
-Leetcode 1598. Crawler Log Folder
-    "The Leetcode file system keeps a log each time some user performs a change folder operation.
+Leetcode 1598. Crawler Log Folder 
 Leetcode 1472. Design Browser History (Medium)
 Leetcode 71. Simplify Path (Medium)
 Leetcode 1047. Remove All Adjacent Duplicates In String
@@ -387,7 +436,7 @@ Leetcode 1425. Constrained Subsequence Sum (Hard)
 Leetcode 1499. Max Value of Equation (Hard)
 Leetcode 1383. Maximum Performance of a Team (Hard)
 -----------------------------------------------------
-7_recursion_tree:
+8_recursion_tree:
 Leetcode 1137. N-th Tribonacci Number
 Leetcode 67. Add Binary
 Leetcode 191. Number of 1 Bits
@@ -453,7 +502,7 @@ Leetcode 472. Concatenated Words (Hard)
 Leetcode 336. Palindrome Pairs (Hard)
 Leetcode 440. K-th Smallest in Lexicographical Order (Hard)
 -----------------------------------------------------
-8_Tree_Traversal_DFS:
+9_Tree_Traversal_DFS:
 Leetcode 144. Binary Tree Preorder Traversal
 Leetcode 270. Closest Binary Search Tree Value
 Leetcode 257. Binary Tree Paths
@@ -533,7 +582,7 @@ Leetcode 399. Evaluate Division (Medium)
 Leetcode 1462. Course Schedule IV (Medium)
 Leetcode 269. Alien Dictionary (Hard)
 -----------------------------------------------------
-9_backtracking:
+10_backtracking:
 Leetcode 17. Letter Combinations of a Phone Number (Medium)
 Leetcode 39. Combination Sum (Medium)
 Leetcode 79. Word Search (Medium)
@@ -577,7 +626,7 @@ Leetcode 488. Zuma Game (Hard)
 Leetcode 257. Binary Tree Paths
 Leetcode 980. Unique Paths III (Hard)
 -----------------------------------------------------
-10_dynamic_programming:
+11_dynamic_programming:
 Leetcode 1137. N-th Tribonacci Number
 Leetcode 1480. Running Sum of 1d Array
 Leetcode 70. Climbing Stairs
@@ -704,53 +753,6 @@ Leetcode 664. Strange Printer (Hard)
 Leetcode 546. Remove Boxes (Hard)
 Leetcode 279. Perfect Squares (Medium)
 Leetcode 343. Integer Break (Medium)
------------------------------------------------------
-11_linked_list:
-Leetcode 237. Delete Node in a Linked List
-Leetcode 203. Remove Linked List Elements
-Leetcode 160. Intersection of Two Linked Lists
-Leetcode 83. Remove Duplicates from Sorted List
-Leetcode 876. Middle of the Linked List
-Leetcode 206. Reverse Linked List
-Leetcode 24. Swap Nodes in Pairs (Medium)
-Leetcode 61. Rotate List (Medium)
-Leetcode 234. Palindrome Linked List
-Leetcode 92. Reverse Linked List II (Medium)
-Leetcode 21. Merge Two Sorted Lists
-Leetcode 114. Flatten Binary Tree to Linked List (Medium)
-Leetcode 141. Linked List Cycle
-Leetcode 142. Linked List Cycle II (Medium)
-Leetcode 143. Reorder List (Medium)
-Leetcode 146. LRU Cache (Medium)
-Leetcode 147. Insertion Sort List (Medium)
-Leetcode 148. Sort List (Medium)
-Leetcode 19. Remove Nth Node From End of List (Medium)
-Leetcode 2. Add Two Numbers (Medium)
-Leetcode 445. Add Two Numbers II (Medium)
-Leetcode 707. Design Linked List (Medium)
-Leetcode 82. Remove Duplicates from Sorted List II (Medium)
-Leetcode 86. Partition List (Medium)
-Leetcode 109. Convert Sorted List to Binary Search Tree (Medium)
-Leetcode 138. Copy List with Random Pointer (Medium)
-Leetcode 328. Odd Even Linked List (Medium)
-Leetcode 369. Plus One Linked List (Medium)
-Leetcode 379. Design Phone Directory (Medium)
-Leetcode 426. Convert Binary Search Tree to Sorted Doubly Linked List (Medium)
-Leetcode 725. Split Linked List in Parts (Medium)
-Leetcode 708. Insert into a Cyclic Sorted List (Medium)
-Leetcode 817. Linked List Components (Medium)
-Leetcode 430. Flatten a Multilevel Doubly Linked List (Medium)
-Leetcode 1019. Next Greater Node In Linked List (Medium)
-Leetcode 2487. Remove Nodes From Linked List (Medium)
-Leetcode 1634. Add Two Polynomials Represented as Linked Lists (Medium)
-Leetcode 1669. Merge In Between Linked Lists (Medium)
-Leetcode 1721. Swapping Nodes in a Linked List (Medium)
-Leetcode 2046. Sort Linked List Already Sorted Using Absolute Values (Medium)
-Leetcode 2095. Delete the Middle Node of a Linked List (Medium)
-Leetcode 1836. Remove Duplicates From an Unsorted Linked List
-Leetcode 1474. Delete N Nodes After M Nodes of a Linked List
-Leetcode 23. Merge k Sorted Lists (Hard)
-Leetcode 25. Reverse Nodes in k-Group (Hard)
 -----------------------------------------------------
 12_Greedy:
 Leetcode 561. Array Partition
